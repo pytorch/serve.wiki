@@ -1,1 +1,0 @@
-![](https://github.com/pytorch/serve/blob/771143a021abc9ad716f9ed4236e60a4a6327c7d/docs/images/SLA.jpg)
